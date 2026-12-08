@@ -2,19 +2,19 @@
   "claude-desktop": {
     "appBundle": "Claude.app",
     "archive": "zip",
-    "version": "18.35363.2",
+    "version": "18.57950.0",
     "source": {
       "type": "claude-releases",
       "channel": "darwin/universal"
     },
     "platforms": {
       "aarch64-darwin": {
-        "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.zip",
-        "hash": "sha256-yhVP3MVUfyUgyaYjX7mU0vTMJZIH/L41DzGbEonrI64="
+        "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.0/Claude-c454c0e7492ac348b5559823b4551e6815654124.zip",
+        "hash": "sha256-Y706SPWd6x7xEv1sqvw5Z3xO+xYX06AKgI6HTZtoh1Y="
       },
       "x86_64-darwin": {
-        "url": "https://downloads.claude.ai/releases/darwin/universal/18.35363.2/Claude-46c892d3651cef29a7cebafbbdd8b13e91f4be30.zip",
-        "hash": "sha256-yhVP3MVUfyUgyaYjX7mU0vTMJZIH/L41DzGbEonrI64="
+        "url": "https://downloads.claude.ai/releases/darwin/universal/18.57950.0/Claude-c454c0e7492ac348b5559823b4551e6815654124.zip",
+        "hash": "sha256-Y706SPWd6x7xEv1sqvw5Z3xO+xYX06AKgI6HTZtoh1Y="
       }
     }
   },
