@@ -41,7 +41,7 @@
   "cryptomator": {
     "appBundle": "Cryptomator.app",
     "archive": "dmg",
-    "version": "1.19.7",
+    "version": "1.20.0",
     "source": {
       "type": "github",
       "repo": "cryptomator/cryptomator",
@@ -53,12 +53,12 @@
     },
     "platforms": {
       "aarch64-darwin": {
-        "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-arm64.dmg",
-        "hash": "sha256-xIGNOMs/mRm/4nbIEnFFlsxQ2k0BqCrC8ivy5ktEFnc="
+        "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-arm64.dmg",
+        "hash": "sha256-ZKJk9LPzE/eTFw5lW8woMJZk7/EAW6gfa66sH7ET7Us="
       },
       "x86_64-darwin": {
-        "url": "https://github.com/cryptomator/cryptomator/releases/download/1.19.7/Cryptomator-1.19.7-x64.dmg",
-        "hash": "sha256-XFdfzr9+CS5L17m92pnU2XIRKNuKub2+6yHInbH6qRs="
+        "url": "https://github.com/cryptomator/cryptomator/releases/download/1.20.0/Cryptomator-1.20.0-x64.dmg",
+        "hash": "sha256-kXJn4BHpUcs9VG4UqiqmBexRUP3k93xPvEot1cuynlw="
       }
     }
   },
