@@ -65,7 +65,7 @@
   "stremio": {
     "appBundle": "Stremio.app",
     "archive": "dmg",
-    "version": "5.1.32",
+    "version": "5.1.33",
     "source": {
       "type": "cdn-probe",
       "anchorUrl": "https://www.stremio.com/downloads",
@@ -79,12 +79,12 @@
     },
     "platforms": {
       "aarch64-darwin": {
-        "url": "https://dl.strem.io/stremio-shell-macos/v5.1.32/Stremio_arm64.dmg",
-        "hash": "sha256-MI+62D9r50i4dTCZu19gHo3AjD7hr2mpDZXd4YKmFRI="
+        "url": "https://dl.strem.io/stremio-shell-macos/v5.1.33/Stremio_arm64.dmg",
+        "hash": "sha256-j8XDxJPSK8DOudbc0rWpwr4egnWQDZPeSHZSBzbJMXo="
       },
       "x86_64-darwin": {
-        "url": "https://dl.strem.io/stremio-shell-macos/v5.1.32/Stremio_x64.dmg",
-        "hash": "sha256-ijXqbNJBy+hA8/4P4hPaIHM8h/NJcpkSbMfNG7o9WQA="
+        "url": "https://dl.strem.io/stremio-shell-macos/v5.1.33/Stremio_x64.dmg",
+        "hash": "sha256-bjm101H9skMLDl1sVhIE3+buJ0eTlRDZ3IMaKPzZg94="
       }
     }
   }
