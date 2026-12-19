@@ -21,7 +21,7 @@
   "dockdoor": {
     "appBundle": "DockDoor.app",
     "archive": "dmg",
-    "version": "1.42.5",
+    "version": "1.42.6",
     "source": {
       "type": "github",
       "repo": "ejbills/DockDoor",
@@ -29,12 +29,12 @@
     },
     "platforms": {
       "aarch64-darwin": {
-        "url": "https://github.com/ejbills/DockDoor/releases/download/1.42.5/DockDoor.dmg",
-        "hash": "sha256-3O2PM4MZqyLkkQGwDUTLrHnDOrlsFqvCQUq88cCCUCE="
+        "url": "https://github.com/ejbills/DockDoor/releases/download/1.42.6/DockDoor.dmg",
+        "hash": "sha256-6aC+AO9rPXhazhkyvwi+EtteYmfaEnHDGGWvMhwlh4A="
       },
       "x86_64-darwin": {
-        "url": "https://github.com/ejbills/DockDoor/releases/download/1.42.5/DockDoor.dmg",
-        "hash": "sha256-3O2PM4MZqyLkkQGwDUTLrHnDOrlsFqvCQUq88cCCUCE="
+        "url": "https://github.com/ejbills/DockDoor/releases/download/1.42.6/DockDoor.dmg",
+        "hash": "sha256-6aC+AO9rPXhazhkyvwi+EtteYmfaEnHDGGWvMhwlh4A="
       }
     }
   },
